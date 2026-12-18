@@ -4,19 +4,16 @@
 * Production ([http://production-ing2.ensg.eu/](http://production-ing2.ensg.eu/))
 
 # Équipes
-Groupes de 8, 12 ou 13 étudiants.
+Groupes de 13 ou 14 étudiants.
 
 * Maîtrise d'OuvrAge (MOA)
     * 1 Product Owner (PO)
     * 2 utilisateurices -> sont également développeur·euses "externes" dans un autre groupe
 * Maîtrise d'OEuvre (MOE)
     * 1 chef·fe d'équipe
-    * 3 équipes de 2 développeur·euses (1 "senior" 1 "junior" : pair programming)
-     + \+ 1 développeur·euse pour les groupes de 13
+    * 3 à 4 équipes de 2 développeur·euses (1 "senior" 1 "junior" : pair programming)
      + \+ 1 équipe "externe" de 2 développeur·euses issue d'un autre groupe
     * 2 devops
-
-Pour 8 étudiants : 1 PO, 1 utilisateurice, 1 chef·fe d'équipe, 1 devops, 2x2 développeur·euse + externes.
 
 # Sujet du projet
 
